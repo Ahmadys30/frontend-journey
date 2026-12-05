@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahmad - Aspiring Front-End Developer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+      <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">Ahmad.dev</a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#hire" class="btn btn-primary btn-sm">Hire</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- HERO SECTION -->
+      <section class="hero">
+        <h1>Front-End Services for Remote Teams &amp; Startups</h1>
+        <p class="subtitle">Clean, accessible React &amp; Next.js interfaces.</p>
+      </section>
+
+      <!-- PRICING CARDS (CSS GRID 3 KOLOM) -->
+      <section id="services" class="pricing-section">
+        <div class="pricing-grid">
+          
+          <!-- Card 1 -->
+          <article class="card">
+            <div class="card-header">
+              <h2>Landing Page</h2>
+              <p class="price">$450</p>
+            </div>
+            <ul class="features">
+              <li>Responsive layout</li>
+              <li>SEO &amp; Lighthouse</li>
+            </ul>
+            <a href="#hire" class="btn btn-outline btn-block">Choose Plan</a>
+          </article>
+
+          <!-- Card 2 (Popular) -->
+          <article class="card card-popular">
+            <span class="badge-popular">*POPULAR*</span>
+            <div class="card-header">
+              <h2>React Web App</h2>
+              <p class="price">$1,200</p>
+            </div>
+            <ul class="features">
+              <li>TypeScript + React</li>
+              <li>API integration</li>
+              <li>Auth &amp; state</li>
+              <li>Unit tests</li>
+              <li>Deploy + Docs</li>
+            </ul>
+            <a href="#hire" class="btn btn-primary btn-block">Choose Plan</a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card">
+            <div class="card-header">
+              <h2>UI Polish &amp; Fix</h2>
+              <p class="price">$300</p>
+            </div>
+            <ul class="features">
+              <li>Bug fixing</li>
+              <li>Speed audit</li>
+            </ul>
+            <a href="#hire" class="btn btn-outline btn-block">Choose Plan</a>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- DIVIDER -->
+      <div class="section-divider">
+        <span>Mini Dashboard Preview</span>
+      </div>
+
+      <!-- MINI DASHBOARD PREVIEW (CSS GRID 2 KOLOM) -->
+      <section id="work" class="dashboard-preview">
+        
+        <!-- Sidebar Kiri -->
+        <aside class="sidebar">
+          <div class="sidebar-title">SIDEBAR</div>
+          <ul class="sidebar-menu">
+            <li><a href="#" class="active">Overview</a></li>
+            <li><a href="#">Clients</a></li>
+            <li><a href="#">Invoices</a></li>
+            <li><a href="#">Settings</a></li>
+          </ul>
+        </aside>
+
+        <!-- Area Konten Utama -->
+        <div class="dashboard-main">
+          <!-- 4 Stat Cards -->
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-label">Active</span>
+              <strong class="stat-value">3</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Clients</span>
+              <strong class="stat-value">5</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Avg Score</span>
+              <strong class="stat-value">98</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">On-Time</span>
+              <strong class="stat-value">100%</strong>
+            </div>
+          </div>
+
+          <!-- Panel Daftar Proyek -->
+          <div class="projects-panel">
+            <h3>Recent Projects Panel</h3>
+            <ul class="project-list">
+              <li class="project-item">
+                <span class="project-name">TalentPulse ATS</span>
+                <span class="status status-progress">In Progress</span>
+              </li>
+              <li class="project-item">
+                <span class="project-name">SaaS Landing Revamp</span>
+                <span class="status status-delivered">Delivered</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+  </body>
+</html>
